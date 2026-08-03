@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiGi — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for MiGi, the migraine tracking app. Your health data stays on your device.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F8F9F4;
+      --surface: #FFFFFF;
+      --text: #1C2119;
+      --muted: #5A6154;
+      --accent: #3E5C3A;
+      --border: #E2E5DC;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131711;
+        --surface: #1C2119;
+        --text: #E8EAE3;
+        --muted: #9BA294;
+        --accent: #A4C29E;
+        --border: #2A3026;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1.25rem 4rem;
+    }
+    main { max-width: 44rem; margin: 0 auto; }
+    h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 0.5rem; }
+    .meta { color: var(--muted); margin-bottom: 2rem; font-size: 0.95rem; }
+    .promise {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin: 2.5rem 0 0.75rem;
+      color: var(--accent);
+    }
+    p { margin-bottom: 0.85rem; }
+    ul { margin: 0 0 0.85rem 1.4rem; }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); }
+    strong { font-weight: 600; }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MiGi Privacy Policy</h1>
+    <p class="meta">Effective date: August 3, 2026</p>
+
+    <div class="promise">
+      <p><strong>Our promise:</strong> MiGi is built privacy-first. Everything you record about your health — attacks, symptoms, triggers, medications — is stored only on your device. We have no user accounts and no servers that hold your health data. We cannot see, sell, or share what you track, because it never reaches us.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>MiGi ("we", "us") is a migraine and headache tracking app. This policy explains what data the app handles, where it goes, and the choices you have. If anything is unclear, contact us at the email at the bottom of this page.</p>
+
+    <h2>2. Data you record in MiGi</h2>
+    <p>When you use MiGi you may log attacks (time, pain intensity, pain quality, affected body regions), symptoms, triggers, relief methods, medications, symptom-free days, and personal custom items. All of this is stored in a local database on your device.</p>
+    <ul>
+      <li>It is <strong>never uploaded</strong> to our servers — we don't operate any servers for user data.</li>
+      <li>No account or registration is required, and none exists.</li>
+      <li>Deleting the app deletes this data from your device.</li>
+    </ul>
+
+    <h2>3. Apple Health</h2>
+    <p>With your explicit permission, MiGi can connect to Apple Health:</p>
+    <ul>
+      <li><strong>Read:</strong> sleep and menstrual cycle data, used only on your device to help you find patterns behind your attacks.</li>
+      <li><strong>Write:</strong> the headache attacks you log can be added to Apple Health.</li>
+    </ul>
+    <p>Health data is processed entirely on your device. It is never transmitted to us or to any third party, never used for advertising or marketing, and never shared with data brokers. You can revoke access at any time in the iOS Settings app under Privacy &amp; Security → Health.</p>
+
+    <h2>4. Weather and location</h2>
+    <p>MiGi can correlate your attack history with local barometric pressure. To do this, the app asks for your <strong>approximate</strong> location (reduced accuracy) and uses it to request weather data from <strong>Apple WeatherKit</strong>. Your location is used for these weather requests only — MiGi stores the resulting pressure values, not your location, and your location is never sent to us. Apple's handling of WeatherKit requests is described in <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. This feature is optional and works only if you grant location permission.</p>
+
+    <h2>5. iCloud backup</h2>
+    <p>You can optionally back up your MiGi data to your <strong>personal iCloud Drive</strong>. Backups are stored in your private iCloud container, protected by your Apple account. We have no access to your iCloud and cannot read your backups. You can delete backups at any time from within the app or from iCloud Drive.</p>
+
+    <h2>6. Exporting and sharing</h2>
+    <p>MiGi lets you export your data as a PDF report (for example, to show your doctor) or as a <code>.migi</code> backup file to move your data to another device. Exports are generated on your device and are shared only when and where <strong>you</strong> choose, using your device's share options. Once you share an export, its further handling is up to you and the app or person you shared it with.</p>
+
+    <h2>7. Usage analytics (optional)</h2>
+    <p>To understand which features are useful, MiGi collects <strong>anonymous</strong> usage statistics through <a href="https://aptabase.com/legal/privacy">Aptabase</a>, a privacy-first analytics service. These events describe app usage only — for example "an attack was logged" or "a report was opened" — and <strong>never include the contents of your health data</strong>: no pain levels, symptoms, triggers, medications, dates of attacks, or anything else you record. Aptabase does not use device identifiers or track you across apps.</p>
+    <p>You can turn analytics off at any time in the app's <strong>Settings</strong>.</p>
+
+    <h2>8. Crash reporting</h2>
+    <p>If the app crashes or malfunctions, a technical report may be sent to <a href="https://sentry.io/privacy/">Sentry</a> so we can fix the problem. These reports contain technical information such as device model, operating system version, app version, and the error's technical details. They do not contain the health data you record in the app.</p>
+
+    <h2>9. Subscriptions and purchases</h2>
+    <p>Payments for MiGi's premium features are processed entirely by <strong>Apple</strong> through the App Store — we never see your name, payment details, or billing address. To manage subscription status, the app uses <a href="https://www.revenuecat.com/privacy/">RevenueCat</a>, which processes an anonymous, randomly generated identifier and purchase receipt information. This is not linked to your identity or your health data.</p>
+
+    <h2>10. Notifications</h2>
+    <p>Reminders and notifications are scheduled locally on your device. No notification data is sent to us or to third parties.</p>
+
+    <h2>11. Data retention and deletion</h2>
+    <ul>
+      <li><strong>Your health data</strong> lives only on your device (and, if enabled, in your private iCloud). Deleting the app removes it from your device; you control your iCloud backups.</li>
+      <li><strong>Analytics data</strong> is anonymous and cannot be linked back to you, so it cannot be individually retrieved or deleted.</li>
+      <li><strong>Crash reports</strong> are retained only as long as needed to diagnose and fix problems.</li>
+    </ul>
+
+    <h2>12. Your rights</h2>
+    <p>Because your data stays under your control, you can exercise your rights directly: view everything in the app, export it at any time, and delete it by removing entries or uninstalling the app. If you are in a region with data-protection laws such as the GDPR, you may also contact us with questions or requests about the limited technical data described above (analytics and crash reports), and we will help where we are able to.</p>
+
+    <h2>13. Children's privacy</h2>
+    <p>MiGi is not directed at children under 13, and we do not knowingly collect any personal information from children.</p>
+
+    <h2>14. Changes to this policy</h2>
+    <p>If we change how MiGi handles data, we will update this policy and the effective date above. Significant changes will be highlighted in the app.</p>
+
+    <h2>15. Contact</h2>
+    <p>Questions or concerns about privacy? Email us at <a href="mailto:vovaklh2024@gmail.com">vovaklh2024@gmail.com</a>.</p>
+
+    <footer>
+      <p>MiGi — migraine tracking that respects your privacy.</p>
+    </footer>
+  </main>
+</body>
+</html>
